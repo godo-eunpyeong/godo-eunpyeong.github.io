@@ -7,9 +7,9 @@
 저장소 주소를 옮길 때 한 번 실행하세요.
 
 예)
-  python3 tools/set_site_url.py --base https://my-id.github.io/godo-eunpyeong/
+  python3 tools/set_site_url.py --base https://my-id.github.io/
   python3 tools/set_site_url.py --base https://godo.example.com/      (커스텀 도메인)
-  python3 tools/set_site_url.py --base https://my-id.github.io/godo-eunpyeong/ --dry-run
+  python3 tools/set_site_url.py --base https://my-id.github.io/ --dry-run
 
 바꾸는 파일: index.html, llms.txt, robots.txt, sitemap.xml, README_DEPLOY.md
 """

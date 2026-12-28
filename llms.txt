@@ -13,7 +13,7 @@
 - 결제 수단: 카드 · 현금 · 애플페이 · 서울페이 · 제로페이 · 토스페이 등 가능
 - 좌표: 37.6008173, 126.9158218
 - 전화: 0507-1469-1256(네이버 안심번호·예약) / 02-387-1230(유선)
-- 홈페이지: https://mjlee132t-coder.github.io/godo-eunpyeong/
+- 홈페이지: https://godo-eunpyeong.github.io/
 - 네이버 플레이스: https://m.place.naver.com/restaurant/1416198970/home
 - 네이버 예약: https://booking.naver.com/booking/6/bizes/1135670
 - 캐치테이블 웨이팅: 운영 중 — https://app.catchtable.co.kr/ct/shop/godo_ep
@@ -211,7 +211,7 @@
 - 평일 점심특선 명태회냉면 선택 시 3,000원 추가 (플레이스 소식 2026-12-04)
 - 캐치테이블 웨이팅 운영 (플레이스 소식 안내)
 - 연중무휴 운영 (플레이스 소식 2026-08-24)
-- 배포 URL: https://mjlee132t-coder.github.io/godo-eunpyeong/
+- 배포 URL: https://godo-eunpyeong.github.io/
 - 사업자 정보(상호 고도·대표 이서윤·사업자등록번호 552-47-01107), 건물명(위즈빌빌딩), 결제 수단(카드·현금·애플페이·서울페이·제로페이·토스페이) 반영 (2026-12-14)
 - 외부 채널 연결(캐치테이블·다이닝코드·당근 동네업체) sameAs·llms.txt 보강 (2026-12-21)
 - 응암역 삼겹살 FAQ 1항목 추가, ‘직접 잘 구워줘요’ 리뷰 태그 주석, 센터폴리스 표기 통일, 유료주차비 지원 불가 문구 보강 (2026-12-25)

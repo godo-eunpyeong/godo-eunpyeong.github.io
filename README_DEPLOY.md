@@ -2,8 +2,8 @@
 
 이 저장소는 **그대로 GitHub Pages에 올려 서비스하는 정적 사이트**입니다. 서버·빌드 과정·시트 연동이 없습니다.
 
-- 배포 주소: **https://mjlee132t-coder.github.io/godo-eunpyeong/**
-- 저장소: **https://github.com/mjlee132t-coder/godo-eunpyeong** (공개 저장소)
+- 배포 주소: **https://godo-eunpyeong.github.io/**
+- 저장소: **https://github.com/godo-eunpyeong/godo-eunpyeong.github.io** (공개 저장소)
 - 배포 방식: `main` 브랜치 / 루트(`/`) → GitHub Pages (Deploy from a branch). `.nojekyll`이 있어 Jekyll 처리 없이 정적 파일을 그대로 서빙합니다.
 
 ---
@@ -26,7 +26,7 @@
 
 ## 배포 확인 체크리스트
 
-`<BASE>` = `https://mjlee132t-coder.github.io/godo-eunpyeong/`
+`<BASE>` = `https://godo-eunpyeong.github.io/`
 
 | 확인 | 주소 | 기대 결과 |
 |---|---|---|
@@ -50,7 +50,7 @@
    (다른 토큰 파일을 요구하면 그 파일을 이 폴더에 받아 두고 커밋하면 됩니다.)
 4. **Sitemaps** → 새 사이트맵 추가: `sitemap.xml` 입력 → **제출**
 5. 상단 검색창 **URL 검사** → `<BASE>` 입력 → **색인 생성 요청**
-6. `site:mjlee132t-coder.github.io/godo-eunpyeong` 검색으로 색인 여부 확인 (색인은 보통 며칠~몇 주 걸립니다)
+6. `site:godo-eunpyeong.github.io` 검색으로 색인 여부 확인 (색인은 보통 며칠~몇 주 걸립니다)
 
 ---
 

@@ -56,4 +56,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://mjlee132t-coder.github.io/godo-eunpyeong/sitemap.xml
+Sitemap: https://godo-eunpyeong.github.io/sitemap.xml
