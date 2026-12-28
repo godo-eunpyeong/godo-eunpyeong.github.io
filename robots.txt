@@ -1,0 +1,59 @@
+# robots.txt — 고도 은평본점 공식 안내 페이지
+# 검색 엔진과 AI 검색 봇이 모두 읽을 수 있도록 전체를 열어 둡니다.
+# 확인일: 2026-12-28
+
+User-agent: *
+Allow: /
+
+# Google 검색 · Gemini
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI (ChatGPT 검색 · ChatGPT · GPT)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# 네이버 · 다음
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# Bing · Apple
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://mjlee132t-coder.github.io/godo-eunpyeong/sitemap.xml
