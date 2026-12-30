@@ -129,6 +129,43 @@
       "closes": "22:00"
     }
   ],
+  "specialOpeningHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "validFrom": "2027-01-01",
+      "validThrough": "2027-01-01",
+      "opens": "11:30",
+      "closes": "15:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "validFrom": "2027-01-01",
+      "validThrough": "2027-01-01",
+      "opens": "16:30",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "validFrom": "2027-01-03",
+      "validThrough": "2027-01-03",
+      "opens": "11:30",
+      "closes": "15:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "validFrom": "2027-01-03",
+      "validThrough": "2027-01-03",
+      "opens": "16:30",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "validFrom": "2027-01-04",
+      "validThrough": "2027-01-04",
+      "opens": "00:00",
+      "closes": "00:00"
+    }
+  ],
   "areaServed": [
     {
       "@type": "Place",
@@ -953,6 +990,32 @@
       .mobile-bar .btn>svg{width:14px;height:14px;}
     }
   }
+  /* ── 2027년 1월 운영 안내 배너 ── */
+  .jan-hours{padding:44px 0 4px;}
+  .jh-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,330px);gap:28px;align-items:center;
+    background:linear-gradient(135deg,#FFFDF8 0%,#FBF1E0 100%);border:1px solid #E7D2AE;border-left:6px solid var(--ember);
+    border-radius:18px;padding:28px 30px;box-shadow:var(--shadow);}
+  .jh-copy .eyebrow{margin-bottom:8px;}
+  .jh-card h2{margin:0 0 10px;font-size:clamp(22px,3vw,30px);line-height:1.25;letter-spacing:-.03em;}
+  .jh-card .lead{font-size:15px;}
+  .jh-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;}
+  .jh-list li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+  .jh-list .jh-date{font-weight:800;font-size:15px;min-width:118px;color:var(--ink);}
+  .jh-list .jh-date em{font-style:normal;color:var(--muted);font-weight:700;}
+  .jh-badge{display:inline-block;border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:800;line-height:1.4;}
+  .jh-badge.jh-ok{background:#E7F3EA;color:#1E6B3A;border:1px solid #BFDCC8;}
+  .jh-badge.jh-short{background:#FBF0D8;color:#8A5A23;border:1px solid #E6CD9B;}
+  .jh-badge.jh-off{background:#FBE5E1;color:#A02E1B;border:1px solid #EDBDB5;}
+  .jh-list .jh-time{font-size:13px;color:var(--body);}
+  .jh-foot{margin:16px 0 0;font-size:13.5px;color:var(--body);}
+  .jh-fig{margin:0;}
+  .jh-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);}
+  @media (max-width:760px){
+    .jan-hours{padding:30px 0 2px;}
+    .jh-card{grid-template-columns:1fr;padding:22px 18px;gap:18px;}
+    .jh-fig{order:-1;max-width:420px;width:100%;margin:0 auto;}
+    .jh-list .jh-date{min-width:0;}
+  }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;} .btn{transition:none;}}
 </style>
 </head>
@@ -1046,6 +1109,28 @@
       <p class="note">확인일 2026-12-28 · 네이버 리뷰 3,898건 · 평점 4.88<br />2층 최대 약 55명 단체석·대관 · 유아의자·아기 식기 · 콜키지 가능</p>
     </div>
   </div>
+
+  <!-- 2027년 1월 운영 안내 -->
+  <section id="jan-hours" class="jan-hours" aria-labelledby="jan-hours-title">
+    <div class="wrap">
+      <div class="jh-card">
+        <div class="jh-copy">
+          <span class="eyebrow">2027 JANUARY · NOTICE</span>
+          <h2 id="jan-hours-title">2027년 1월 운영 안내</h2>
+          <p class="lead">새해 1월 운영 일정을 안내드립니다. 아래 변동 일정을 제외한 1월 모든 날짜는 평소와 동일하게 정상 운영합니다.</p>
+          <ul class="jh-list">
+            <li><span class="jh-date">1월 1일 <em>금</em> · 신정</span><b class="jh-badge jh-ok">정상 운영</b><span class="jh-time">11:30 ~ 22:00</span></li>
+            <li><span class="jh-date">1월 3일 <em>일</em></span><b class="jh-badge jh-short">21시 마감</b><span class="jh-time">11:30 ~ 21:00 · 브레이크 15:00~16:30</span></li>
+            <li><span class="jh-date">1월 4일 <em>월</em></span><b class="jh-badge jh-off">휴무</b><span class="jh-time">정상 영업 없음</span></li>
+          </ul>
+          <p class="jh-foot">그 외 1월 모든 날짜는 평소와 동일하게 매일 11:30~22:00 · 브레이크타임 15:00~16:30 · 라스트오더 21:00에 운영합니다.</p>
+        </div>
+        <figure class="jh-fig">
+          <img src="./images/godo-2027-01-hours.png" alt="2027년 1월 운영 안내 달력 — 1월 1일(금) 정상 운영, 1월 3일(일) 21시 마감, 1월 4일(월) 휴무" width="1080" height="1080" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <!-- STORY -->
   <section id="story">
@@ -1289,7 +1374,7 @@
         <div class="info-row"><div class="lb">주소</div><div class="vl"><b>서울 은평구 연서로 19, 위즈빌빌딩 1층·2층</b><small>지번: 서울 은평구 역촌동 83-39</small></div></div>
         <div class="info-row"><div class="lb">지하철</div><div class="vl"><b>6호선 응암역 2번 출구 도보 3분(179m)</b><small>출구 에스컬레이터로 올라와 큰길 따라 직진 → 사암당한의원 → 센터폴리스 → 두레생협·약국 → 스타벅스 건물을 지나 바로 옆 빨간 벽돌 건물 1층 정문</small></div></div>
         <div class="info-row"><div class="lb">버스</div><div class="vl"><b>‘응암역 2번 출구’ 정류장 하차</b><small>정류장에서 내리면 매장이 바로 근처입니다.</small></div></div>
-        <div class="info-row"><div class="lb">영업시간</div><div class="vl"><b>매일 11:30 ~ 22:00 · 연중무휴</b><small>브레이크타임 15:00~16:30 · 라스트오더 21:00 · 평일 점심특선 11:30~14:30</small></div></div>
+        <div class="info-row"><div class="lb">영업시간</div><div class="vl"><b>매일 11:30 ~ 22:00 · 연중무휴</b><small>브레이크타임 15:00~16:30 · 라스트오더 21:00 · 평일 점심특선 11:30~14:30<br />2027년 1월: 1월 1일(금) 신정 정상 운영 · 1월 3일(일) 21시 마감 · 1월 4일(월) 휴무</small></div></div>
         <div class="info-row"><div class="lb">주차</div><div class="vl"><b>매장 앞 1·2·3번, 총 3대 무료</b><small>예약 불가 · 앞뒤 차량 이동을 위해 차 키를 카운터에 맡겨 주세요. 5번 자리·매장 옆 사잇길(어린이 보호구역 단속)·건물 뒤편은 주차 불가입니다. 매장 앞 무료 주차 3대 외 인근 유료주차장은 유료주차비 지원 불가입니다.</small></div></div>
         <div class="info-row"><div class="lb">만차 시</div><div class="vl"><b>센터폴리스 주차장 (연서로 9, 매장에서 약 80m, 24시간)</b><small>투루파킹 응암역센터폴리스 · 현장 30분 2,500원 · 모두의주차장 앱 선불권 사용 가능 · 유료주차비 지원 불가(매장 주차 지원 없음)</small></div></div>
         <div class="info-row"><div class="lb">전화</div><div class="vl"><b><a href="tel:050714691256" style="text-decoration:none">0507-1469-1256</a></b><small>유선 02-387-1230 · 13명 이상 단체·2층 대관(최대 약 55명) 문의</small></div></div>
